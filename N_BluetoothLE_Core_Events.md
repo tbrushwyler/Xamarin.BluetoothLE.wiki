@@ -1,8 +1,4 @@
 # BluetoothLE.Core.Events Namespace
- 
-
-\[Missing <summary> documentation for "N:BluetoothLE.Core.Events"\]
-
 
 ## Classes
 &nbsp;<table><tr><th></th><th>Class</th><th>Description</th></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_BluetoothLE_Core_Events_CharacteristicDiscoveredEventArgs">CharacteristicDiscoveredEventArgs</a></td><td>
